@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35747643/README.md)
+[README.md](https://github.com/user-attachments/files/35747865/README.md)
 # IT9002 NLP Individual Project: Banking77 Intent Detection
 
 Sara Jasim Alsubait (202609202), Bahrain Polytechnic, MSc AI.
@@ -37,9 +37,6 @@ All notebooks are saved with their outputs, so the results can be read without r
 ## The fine-tuned BERT model
 
 The BERT weights file is about 420 MB, which is larger than GitHub allows, so it is not stored here. Running Section 13 of the Task 1 notebook recreates it in about four minutes on a Colab T4 GPU.
-
-<!-- If you upload the model to Google Drive, replace this line with: The trained model can also be downloaded here: LINK -->
-
 ## Running the notebooks
 
 The notebooks were run on Google Colab with a Tesla T4 GPU. Open a notebook in Colab, choose Runtime, then Change runtime type, then T4 GPU, and run the cells from top to bottom. Random seeds are fixed at 42 so the results can be repeated.
