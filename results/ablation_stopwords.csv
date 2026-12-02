@@ -1,0 +1,4 @@
+variant,features,val_macro_f1,test_accuracy,test_macro_f1
+stop words kept (selected),8077.0,0.8925,0.8932,0.8938
+stop words removed,5675.0,0.843,0.8578,0.8583
+difference (removed − kept),-2402.0,-0.04949999999999999,-0.03539999999999999,-0.03550000000000009

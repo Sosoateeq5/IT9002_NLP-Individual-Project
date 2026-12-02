@@ -1,0 +1,26 @@
+{
+ "source": "Hugging Face {'revision': 'refs/convert/parquet'}",
+ "official_train": 10003,
+ "official_test": 3080,
+ "intents": 77,
+ "train_after_cleaning": 9992,
+ "train": 8992,
+ "validation": 1000,
+ "test": 3080,
+ "median_words_per_message": 10.0,
+ "quality_checks": {
+  "empty training messages": 0,
+  "empty test messages": 0,
+  "duplicate rows inside training": 4,
+  "duplicate rows inside test": 1,
+  "training rows also in test": 7,
+  "duplicated training texts with conflicting intents": 0
+ },
+ "hardware": {
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "cpu_count": 2,
+  "ram_gb": 13.6,
+  "gpu": "Tesla T4"
+ }
+}

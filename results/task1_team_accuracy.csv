@@ -1,0 +1,6 @@
+model,intent accuracy,team accuracy,errors,errors inside the right team (%)
+Majority baseline,0.013,0.1429,3040,13.2
+Linear SVM,0.8867,0.9526,349,58.2
+Logistic Regression,0.8932,0.9591,329,61.7
+Naive Bayes,0.8464,0.9244,473,50.7
+BERT (fine-tuned),0.9334,0.9786,205,67.8

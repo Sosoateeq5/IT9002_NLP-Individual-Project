@@ -1,0 +1,53 @@
+{
+ "thresholds": {
+  "msp": 0.6134499698877335,
+  "energy": 6.933157730102539
+ },
+ "oos_results": {
+  "BERT + max softmax probability": {
+   "AUROC": 0.9718,
+   "FPR at 95% TPR": 0.148,
+   "threshold": 0.6134,
+   "OOS recall": 0.858,
+   "OOS precision": 0.8412,
+   "OOS F1": 0.8495,
+   "in-scope accepted": 0.9474,
+   "in-scope accuracy (no rejection)": 0.9334,
+   "in-scope accuracy (with rejection)": 0.9065
+  },
+  "BERT + energy score": {
+   "AUROC": 0.9846,
+   "FPR at 95% TPR": 0.061,
+   "threshold": 6.9332,
+   "OOS recall": 0.95,
+   "OOS precision": 0.8197,
+   "OOS F1": 0.88,
+   "in-scope accepted": 0.9321,
+   "in-scope accuracy (no rejection)": 0.9334,
+   "in-scope accuracy (with rejection)": 0.8857
+  }
+ },
+ "latency": [
+  {
+   "model": "BERT (fine-tuned)",
+   "device": "Tesla T4",
+   "p50 ms": 14.5,
+   "p95 ms": 23.6,
+   "mean ms": 15.9
+  },
+  {
+   "model": "BERT (fine-tuned)",
+   "device": "CPU (x86_64)",
+   "p50 ms": 176.3,
+   "p95 ms": 405.1,
+   "mean ms": 206.8
+  },
+  {
+   "model": "qwen2.5:7b-instruct-q4_K_M (prompted, V3)",
+   "device": "Tesla T4, 15360 MiB (recorded run)",
+   "p50 ms": 191.3,
+   "p95 ms": 301.6,
+   "mean ms": 201.1
+  }
+ ]
+}

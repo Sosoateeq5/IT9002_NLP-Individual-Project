@@ -1,0 +1,20 @@
+# Environment for running all notebooks locally (tested setup: conda, Python 3.12)
+# conda create -n it9002 python=3.12 -y && conda activate it9002 && pip install -r requirements.txt
+# python -m spacy download en_core_web_sm
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+nltk
+spacy>=3.8
+gensim>=4.4
+datasets
+torch
+transformers>=4.46
+accelerate
+joblib
+requests
+psutil
+ipykernel
+streamlit

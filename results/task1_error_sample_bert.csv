@@ -1,0 +1,11 @@
+,text,actual,predicted (BERT),confidence,logistic regression,same team,LR also wrong,selection
+1866,"I would like to know why my payment is still pending, can you help?",pending_transfer,pending_card_payment,0.982,pending_card_payment,False,True,most confident
+2763,Where do I find the exchange rate?,exchange_charge,exchange_rate,0.976,exchange_rate,True,True,most confident
+775,My cash withdrawal was partly declined,wrong_amount_of_cash_received,declined_cash_withdrawal,0.976,declined_cash_withdrawal,True,True,most confident
+156,How can I check the exchange rate applied to my transaction?,card_payment_wrong_exchange_rate,exchange_rate,0.975,wrong_exchange_rate_for_cash_withdrawal,False,True,most confident
+2761,whats your exchange rate,exchange_charge,exchange_rate,0.975,exchange_rate,True,True,most confident
+1165,What is the need to verify my identity?,why_verify_identity,verify_my_identity,0.874,why_verify_identity,True,False,frequent pair
+3,Is there a way to know when my card will arrive?,card_arrival,card_delivery_estimate,0.803,card_arrival,True,False,frequent pair
+281,my card was not in the mail again can you advise?,card_delivery_estimate,card_arrival,0.896,card_delivery_estimate,True,False,frequent pair
+2685,How long does it take for an international transfer into my account?,balance_not_updated_after_bank_transfer,transfer_timing,0.932,balance_not_updated_after_bank_transfer,True,False,frequent pair
+1006,The app wouldn't accept my top up.,top_up_reverted,top_up_failed,0.961,top_up_reverted,True,False,frequent pair

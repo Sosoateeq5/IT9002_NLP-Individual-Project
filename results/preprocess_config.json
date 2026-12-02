@@ -1,0 +1,22 @@
+{
+ "task1_classical": {
+  "unicode_norm": true,
+  "expand": true,
+  "lowercase": true,
+  "numbers": true,
+  "alpha_only": true,
+  "stop_words": null,
+  "reduce": "chosen in Task 1 grid search"
+ },
+ "task1_bert": "raw text, bert-base-uncased WordPiece tokenizer, max_length=64",
+ "task2_topics": {
+  "unicode_norm": true,
+  "expand": true,
+  "lowercase": true,
+  "numbers": true,
+  "alpha_only": true,
+  "stop_words": "NLTK English",
+  "placeholders": "removed",
+  "reduce": "lemma"
+ }
+}

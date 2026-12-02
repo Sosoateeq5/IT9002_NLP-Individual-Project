@@ -1,0 +1,12 @@
+{
+ "qwen2.5:7b-instruct-q4_K_M": {
+  "parameters": "7.6B",
+  "download_gb": 4.68,
+  "hardware": "Tesla T4, 15360 MiB"
+ },
+ "qwen2.5:3b-instruct-q4_K_M": {
+  "parameters": "3.1B",
+  "download_gb": 1.93,
+  "hardware": "Tesla T4, 15360 MiB"
+ }
+}

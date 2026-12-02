@@ -1,0 +1,8 @@
+team,messages,BERT accuracy,LR accuracy,BERT gain
+Transfers,440,0.891,0.859,0.032
+Top-ups,440,0.925,0.87,0.055
+Exchange & currency,200,0.935,0.905,0.03
+Cards,840,0.936,0.896,0.04
+Card payments & refunds,440,0.945,0.909,0.036
+Cash & ATM,280,0.95,0.907,0.043
+Account & security,440,0.957,0.914,0.043

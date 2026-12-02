@@ -1,0 +1,4 @@
+prompt version,accuracy,macro_f1,invalid_rate,repaired_rate,mean_seconds,median_seconds,mean_output_tokens
+V1 zero-shot minimal,0.6361,0.6111,0.0079,0.034,0.5123,0.1527,4.7408
+V2 zero-shot instructed,0.6178,0.5975,0.0079,0.0366,0.178,0.1589,4.7644
+V3 few-shot (1 per intent),0.7277,0.7164,0.0,0.0131,0.2052,0.1902,4.9136

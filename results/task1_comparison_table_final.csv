@@ -1,0 +1,7 @@
+model,configuration,train_seconds,test_accuracy,test_macro_f1,test_weighted_f1,predict_ms_per_1000,predict_seconds_per_1000
+Majority baseline,most frequent intent,0.0,0.013,0.0003,0.0003,,
+Linear SVM,"none, ngram=(1, 2), sublinear=True, min_df=1, {'C': 1, 'class_weight': None}",0.99,0.8867,0.8863,0.8863,19.6,0.02
+Logistic Regression,"lemma, ngram=(1, 2), sublinear=True, min_df=2, {'C': 10, 'class_weight': None}",14.56,0.8932,0.8938,0.8938,40.2,0.04
+Naive Bayes,"lemma, ngram=(1, 2), sublinear=True, min_df=2, {'alpha': 0.1}",0.25,0.8464,0.8441,0.8441,20.2,0.02
+BERT (fine-tuned),"bert-base-uncased, max_length=64, lr=5e-5, batch=32, best epoch 5 of 5",229.2,0.9334,0.9335,0.9335,3267.7,3.27
+"Qwen2.5-7B-Instruct (prompted, V3)","qwen2.5:7b-instruct-q4_K_M, prompt V3 few-shot (1 per intent), temperature 0, no training",0.0,0.6987,0.6885,0.6885,201121.6,201.12

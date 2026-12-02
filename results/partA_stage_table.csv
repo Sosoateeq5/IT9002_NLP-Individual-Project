@@ -1,0 +1,7 @@
+stage,tokens,types
+Raw text,121595,2660
+Unicode normalized,121596,2659
+Contractions expanded,121596,2651
+Lowercased,121588,2344
+Numbers and currency replaced,121648,2310
+Alphabetic tokens only,109102,2215

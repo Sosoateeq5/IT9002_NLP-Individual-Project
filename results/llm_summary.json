@@ -1,0 +1,54 @@
+{
+ "model": "qwen2.5:7b-instruct-q4_K_M",
+ "hardware": "Tesla T4, 15360 MiB",
+ "best_prompt": "V3 few-shot (1 per intent)",
+ "validation": {
+  "V1 zero-shot minimal": {
+   "accuracy": 0.6361,
+   "macro_f1": 0.6111,
+   "invalid_rate": 0.0079,
+   "repaired_rate": 0.034,
+   "mean_seconds": 0.5123,
+   "median_seconds": 0.1527,
+   "mean_output_tokens": 4.7408
+  },
+  "V2 zero-shot instructed": {
+   "accuracy": 0.6178,
+   "macro_f1": 0.5975,
+   "invalid_rate": 0.0079,
+   "repaired_rate": 0.0366,
+   "mean_seconds": 0.178,
+   "median_seconds": 0.1589,
+   "mean_output_tokens": 4.7644
+  },
+  "V3 few-shot (1 per intent)": {
+   "accuracy": 0.7277,
+   "macro_f1": 0.7164,
+   "invalid_rate": 0.0,
+   "repaired_rate": 0.0131,
+   "mean_seconds": 0.2052,
+   "median_seconds": 0.1902,
+   "mean_output_tokens": 4.9136
+  }
+ },
+ "test": {
+  "accuracy": 0.6987012987012987,
+  "macro_f1": 0.6885013575507933,
+  "invalid_rate": 0.0016233766233766235,
+  "repaired_rate": 0.006493506493506494,
+  "mean_seconds": 0.20112155884934982,
+  "median_seconds": 0.19129642149994192,
+  "mean_output_tokens": 4.893831168831169
+ },
+ "small_model": {
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "accuracy": 0.6155844155844156,
+  "macro_f1": 0.6016451294975148,
+  "invalid_rate": 0.009415584415584415,
+  "repaired_rate": 0.023376623376623377,
+  "mean_seconds": 0.11783498714675451,
+  "median_seconds": 0.1112213804999555,
+  "mean_output_tokens": 4.876298701298701
+ },
+ "api_cost_per_1000_usd": 0.0
+}

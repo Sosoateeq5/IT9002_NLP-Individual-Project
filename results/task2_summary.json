@@ -1,0 +1,18 @@
+{
+ "model": "NMF",
+ "k": 10,
+ "c_v": 0.4173,
+ "min_topic_c_v": 0.3022,
+ "test": {
+  "purity": 0.11803064884251711,
+  "intent_concentration": 0.707205738506684,
+  "nmi": 0.4440660096786204,
+  "unassigned": 13.0
+ },
+ "random": {
+  "purity": 0.029018584936419956,
+  "intent_concentration": 0.23045321160743398,
+  "nmi": 0.036625812234458,
+  "unassigned": 13.0
+ }
+}

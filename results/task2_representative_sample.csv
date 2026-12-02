@@ -1,0 +1,31 @@
+topic,topic name,weight,message,true intent
+0,"Card ordering, activation and expiry",1.0,What do I do when my card is about to expire?,card_about_to_expire
+0,"Card ordering, activation and expiry",1.0,What do I do when my card expires?,card_about_to_expire
+0,"Card ordering, activation and expiry",1.0,My card is about to expire.,card_about_to_expire
+1,Transfers,1.0,Can you tell me what the transfer policy is?,top_up_by_bank_transfer_charge
+1,Transfers,1.0,Is a SWIFT transfer okay?,top_up_by_bank_transfer_charge
+1,Transfers,1.0,can i do a transfer with swift,top_up_by_bank_transfer_charge
+2,Charges and fees,1.0,Why am I being charged more ?,card_payment_wrong_exchange_rate
+2,Charges and fees,1.0,I have been charged twice,transaction_charged_twice
+2,Charges and fees,1.0,Why am I being charged twice?,transaction_charged_twice
+3,Cash and ATM withdrawals,1.0,how long til my cash out goes through?,pending_cash_withdrawal
+3,Cash and ATM withdrawals,1.0,How long does the cash withdrawal take to pend?,pending_cash_withdrawal
+3,Cash and ATM withdrawals,1.0,I asked for $100 cash but only got $20?,wrong_amount_of_cash_received
+4,Top-ups and mobile wallets,1.0,How do I use auto top up?,automatic_top_up
+4,Top-ups and mobile wallets,1.0,why hasn't my top up gone through yet,pending_top_up
+4,Top-ups and mobile wallets,1.0,Can I use my Apple Watch to to top up?,apple_pay_or_google_pay
+5,Card payments and direct debits,1.0,I tryed to make a top-up with cryptocurrency but the payment was referted.,top_up_reverted
+5,Card payments and direct debits,1.0,There is a suspicious direct debit payment.,direct_debit_payment_not_recognised
+5,Card payments and direct debits,1.0,Payment i did not do,card_payment_not_recognised
+6,Something not working,1.0,My top-up isn't working.,top_up_failed
+6,Something not working,0.996,How do I make contactless work,contactless_not_working
+6,Something not working,0.996,Why isn't my contactless not working?,contactless_not_working
+7,PIN and personal details,1.0,How do I get my PIN unlocked?,pin_blocked
+7,PIN and personal details,1.0,"My pin was blocked, how do I make it so I can use it?",pin_blocked
+7,PIN and personal details,1.0,Will you reinstate my PIN?,pin_blocked
+8,Account and money movements,1.0,How long until the money is in my account?,transfer_timing
+8,Account and money movements,0.995,When will money be available in my account?,transfer_timing
+8,Account and money movements,0.993,I am not satisfied with your company and would like to delete my accounts!,terminate_account
+9,Currencies and exchange,1.0,Can I exchange to EUR?,fiat_currency_support
+9,Currencies and exchange,1.0,What currencies do you do exchanges for?,fiat_currency_support
+9,Currencies and exchange,1.0,"I will need to exchange currencies frequently, will I be able to get a discount?",exchange_charge

@@ -1,0 +1,4 @@
+model,device,p50 ms,p95 ms,mean ms
+BERT (fine-tuned),Tesla T4,14.5,23.6,15.9
+BERT (fine-tuned),CPU (x86_64),176.3,405.1,206.8
+"qwen2.5:7b-instruct-q4_K_M (prompted, V3)","Tesla T4, 15360 MiB (recorded run)",191.3,301.6,201.1

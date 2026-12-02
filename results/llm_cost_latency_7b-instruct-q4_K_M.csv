@@ -1,0 +1,11 @@
+,value
+model file,qwen2.5:7b-instruct-q4_K_M
+hardware,"Tesla T4, 15360 MiB"
+mean latency (s),0.201
+median latency (s),0.191
+95th percentile latency (s),0.302
+"time for 1,000 messages (min)",3.4
+messages per hour,17899
+prompt characters per message,10142
+output tokens per message (mean),4.9
+"API cost per 1,000 messages (USD)",0.0

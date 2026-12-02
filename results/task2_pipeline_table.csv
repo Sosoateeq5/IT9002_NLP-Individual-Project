@@ -1,0 +1,5 @@
+stage,tokens,types,mean words per message,empty messages
+1. Part A cleaning,109102,2215,12.13,0
+"2-4. content lemmas, stop words removed",33860,1343,3.77,27
+5. phrases joined,33052,1353,3.68,27
+6. dictionary filter,31665,495,3.52,44

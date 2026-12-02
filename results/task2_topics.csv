@@ -1,0 +1,11 @@
+topic,top 10 words,c_v,share of test messages (%),name
+0,"card, new, virtual, activate, order, disposable, disposable_virtual, expire, physical, decline",0.403,21.2,"Card ordering, activation and expiry"
+1,"transfer, decline, pende, bank, fail, cancel, wait, complete, money, beneficiary",0.318,9.9,Transfers
+2,"charge, fee, extra, statement, transaction, pay, withdraw, pound, purchase, free",0.449,7.3,Charges and fees
+3,"cash, withdrawal, atm, exchange_rate, pende, withdraw, show, deposit, wrong, amount",0.504,8.2,Cash and ATM withdrawals
+4,"top, cheque, google_pay, revert, limit, verify, apple_watch, apple_pay, bank, pende",0.552,8.7,Top-ups and mobile wallets
+5,"payment, pende, show, app, cancel, decline, revert, direct_debit, recognize, statement",0.346,7.6,Card payments and direct debits
+6,"work, seem, time, google_pay, virtual, contactless, passcode, apple_pay, disposable_virtual, identity",0.48,6.4,Something not working
+7,"pin, change, find, unblock, bank, block, number, receive, detail, wrong",0.302,6.3,PIN and personal details
+8,"account, money, add, show, transaction, send, receive, refund, deposit, friend",0.403,14.4,Account and money movements
+9,"currency, exchange, app, foreign, support, gbp, discount, hold, cost, accept",0.416,9.5,Currencies and exchange

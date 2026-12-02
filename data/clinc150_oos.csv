@@ -1,0 +1,1101 @@
+text,intent,split
+set a warning for when my bank account starts running low,oos,validation
+a show on broadway,oos,validation
+who has the best record in the nfl,oos,validation
+how do i find the area of a circle,oos,validation
+how many onions do i have on hand,oos,validation
+what is the name of the 13th president,oos,validation
+show me recent activity in my backyard,oos,validation
+how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,oos,validation
+does our bank have free notary,oos,validation
+what were the top stories this week,oos,validation
+can i mix antifreeze with water,oos,validation
+are any earning reports due,oos,validation
+show me the channel guide,oos,validation
+is the pnc bank open,oos,validation
+where does the power steering fluid go,oos,validation
+when was the last time the president visited floridau,oos,validation
+how can i keep my windshield from fogging up in winter,oos,validation
+how do i compute the median of a set of numbers,oos,validation
+what is happening with brexit right nowu,oos,validation
+are there any new companies to look out for,oos,validation
+can you tell me how to compute price per ounce,oos,validation
+how to unclog a drain,oos,validation
+am kind of busy now,oos,validation
+what new reality shows are there for 2019,oos,validation
+what is the purpose or benefit of a cash advance,oos,validation
+how can i root an android phone,oos,validation
+is android better than iphone,oos,validation
+are androids expensive,oos,validation
+how long does it take to become an architect,oos,validation
+who are some famous living architects,oos,validation
+find out for me as to why people get autism,oos,validation
+is autism a genetic disease,oos,validation
+is flu contagious,oos,validation
+is it true that nicotine is harder to kick than heroin,oos,validation
+please inform me on bad habits and overcoming them,oos,validation
+are bad habits closely related with addictions,oos,validation
+does hypnosis work to break bad habits,oos,validation
+king of acid,oos,validation
+suo2,oos,validation
+what university in the united states offers the best biomedical engineering program,oos,validation
+what's the definition of nuclear engineering,oos,validation
+when was electrical engineering created,oos,validation
+what is naval engineering,oos,validation
+is it possible to survive in a black hole,oos,validation
+where do black holes come from,oos,validation
+what are black holes,oos,validation
+what was the final vote count in the brexit referendum,oos,validation
+can you tell me the latest georgia news,oos,validation
+is the brexit finalized yet,oos,validation
+the birds fly with there wings,oos,validation
+how the birds fly,oos,validation
+where does cannabis originate from,oos,validation
+how are my cannabis stocks doing,oos,validation
+is marijuana addictive,oos,validation
+should i hit or stay at 17 in blackjack,oos,validation
+what game has the best odds at a casino,oos,validation
+what's the best opening gambit for a game of chess,oos,validation
+what side in chess has the general advantage,oos,validation
+how do i get better at go,oos,validation
+how high does my sat score need to be to get into harvard,oos,validation
+what'll an education at boulder state college run,oos,validation
+what's the average gpa to get into yale,oos,validation
+what act score is considered good,oos,validation
+what cryptocurrency gained the most in 2018,oos,validation
+what's the best crypto to buy in 2019,oos,validation
+how is crypto legal,oos,validation
+are there any cybersecurity jobs available in pittsburgh,oos,validation
+how many firewalls should i have and what type,oos,validation
+how can i breach a network,oos,validation
+how does cybersecurity work,oos,validation
+how many countries in the world are democracies,oos,validation
+is the united states a democracy,oos,validation
+which nations are not democratic,oos,validation
+how does a democracy work,oos,validation
+please get me my wheelchair,oos,validation
+what's the best dog food to feed my puppy,oos,validation
+how do you know when your dog is ill,oos,validation
+what dog breed sold the most in 2018,oos,validation
+how much food should i feed my cat,oos,validation
+what does it mean if i dream of falling off a building,oos,validation
+is it bad to not remember your dreams,oos,validation
+why do we dream,oos,validation
+"do ducks eat meat, vegetables, or both",oos,validation
+what is the friendliest breed,oos,validation
+what do geese eat,oos,validation
+do ducks sleep,oos,validation
+are over the ear headphones better than in ear headphones,oos,validation
+what brand of earphones is the best reviewed of 2019,oos,validation
+are white and brown eggs any different,oos,validation
+where do eggs come from,oos,validation
+how can i easily replace a string on my guitar,oos,validation
+how do you learn how to play electric violin,oos,validation
+can you give me the standard tuning notes,oos,validation
+what is the cheapest electric guitar,oos,validation
+you want to know about current time now,oos,validation
+what does it mean to have equality,oos,validation
+what site publishes the most fake news,oos,validation
+can you tell me some fake news,oos,validation
+is cnn really fake news,oos,validation
+why is there fake news,oos,validation
+how much has the dow changed today,oos,test
+how many prime numbers are there between 0 and 100,oos,test
+can you tell me how to solve simple algebraic equations with one variable,oos,test
+can you dim the brightness of my screen,oos,test
+what is the account number to the internet service i have,oos,test
+can you see a hdmi cord,oos,test
+what veggies can i pair with mushrooms,oos,test
+can you put the car in fuel efficient mode,oos,test
+at what age can someone get a card,oos,test
+please find today's most read stories from the new york times todayi,oos,test
+how do i get red wine out of a couch cushion,oos,test
+can you tell me who sells dixie paper plates,oos,test
+who invented the internet,oos,test
+what big news happened over the weekend,oos,test
+what is happening in politicsu,oos,test
+how is my driving,oos,test
+is the earth flat,oos,test
+what is the best way to clean ceiling fans,oos,test
+please tell me the status of the government shutdown,oos,test
+what oil is best for chicken,oos,test
+what is today's big article in the washington post,oos,test
+has there been anything breaking this afternoon,oos,test
+what are yahoo's top stories right now,oos,test
+what's at movies,oos,test
+what is the amount of blood needed to stay alive,oos,test
+can you add a bag to my reservation,oos,test
+can you auto-pilot the car,oos,test
+wash windshield,oos,test
+can you tell me what credit cards i have open,oos,test
+did the stock market finish up for the day,oos,test
+what is the population of south africa,oos,test
+watch the fbi,oos,test
+can you find the answer to number 26 in this algebra two textbook,oos,test
+how to remove a stripped bolt,oos,test
+which stocks have lost the least today,oos,test
+what are some things i can do on the way to work,oos,test
+how many steps have i taken today,oos,test
+can you fill in my credit card number on the screen,oos,test
+who won the patriots game last nightu,oos,test
+is anything being newscasted about the threat of famine in chadu,oos,test
+what are the different types of tvs,oos,test
+do laundry,oos,test
+what did trump do todayu,oos,test
+how many miles does my car currently have,oos,test
+close all internet tabs,oos,test
+can you sell stocks for me,oos,test
+how do you treat an iron skillet,oos,test
+how much has microsoft's stock changed over the last year,oos,test
+what is the best product for removing soap scum,oos,test
+read text,oos,test
+park the car,oos,test
+show me a list of top rated airlines,oos,test
+may i finish washing then i give you please,oos,test
+do i have overdraft protection,oos,test
+can you delete my saved credit card,oos,test
+can you give me the most current market news,oos,test
+did the supreme court nominee get approvedu,oos,test
+which company has gone up the most today,oos,test
+who were the superbowl 23 champions,oos,test
+can you tell me how to clean a fish tank,oos,test
+open cnn websiteo,oos,test
+how do i make my android phone more secure,oos,test
+i need to update my address,oos,test
+what is that crunchy stuff on creme bruleo,oos,test
+which airports do southwest service around the greater new york city area,oos,test
+can you retrieve client d's file please,oos,test
+can you list all channels of a certain category,oos,test
+where does jelly come from,oos,test
+can you tell me the s&p average,oos,test
+how would you rate the airport i am traveling to,oos,test
+am i too old to be a sugar babyo,oos,test
+what was the closing number of the nasdaq today,oos,test
+has ko gone up or down,oos,test
+how many cars average are on the road daily,oos,test
+what does the plus sign mean on my dashboard,oos,test
+how is ford's stock doing,oos,test
+what is my checking account number,oos,test
+when should i remove my snow tires,oos,test
+which stocks gained the most today,oos,test
+what is the fee for a cash advance,oos,test
+tell me about the earthquake in california that happened this morning,oos,test
+change color contrast,oos,test
+what is the golden ratio's number,oos,test
+is the bank open on mlk day,oos,test
+can i deposit a check,oos,test
+"from the second of the left ,the pink one",oos,test
+go and check the fridge,oos,test
+can you tell me the score of the heat game,oos,test
+can you mark this note as important,oos,test
+can you tell me how to multiply two fractions,oos,test
+i want to find a new car under $25000,oos,test
+when is the next full moon,oos,test
+how do i change the windshield wipers,oos,test
+why is the sky blue,oos,test
+should i do a complete stop at red lights,oos,test
+are all televisions high definition,oos,test
+can you tell me today's headlines pleasei,oos,test
+who invented custardo,oos,test
+how to be millionare,oos,test
+when does the stock market update,oos,test
+can you tell me how to get gum out of my rug,oos,test
+how can i get a better rate on my card,oos,test
+open up internet browser,oos,test
+it is white colour,oos,test
+what makes pi so mathematically important,oos,test
+why can you have the square root of a negative number,oos,test
+how much time do i have left on my 0% apr,oos,test
+what are the highest-rated android phones,oos,test
+what time do i need to arrive to make it on time,oos,test
+find articles about the protests in parisi,oos,test
+can you tell me how fast the average airplane enroute to california goes,oos,test
+how many hurricanes are in an average hurricane season,oos,test
+how does my current htc phone compare to other android phones,oos,test
+what movies are available,oos,test
+how many items are in a bakers dozen,oos,test
+what articles are written at the cnn site about the women's march,oos,test
+when does napa close,oos,test
+what is the current price of tsla,oos,test
+when will world war 3 begin,oos,test
+what's going on in the world today,oos,test
+what battery percentage is my phone at,oos,test
+can you sign out of my bank login,oos,test
+what is one standard deviation,oos,test
+has the market been up or down since the beginning of this year,oos,test
+how many moons does mars have,oos,test
+what is the cashback rate for my credit card,oos,test
+who has the best record in the nba,oos,test
+how long is the bank open until,oos,test
+what are some good games for my android phone,oos,test
+can my grace period be extended any possible way,oos,test
+how much over will overdraft protection cover,oos,test
+how fast am i going,oos,test
+who was the first person to discover cells,oos,test
+how many people died in yesterday's storm,oos,test
+how much memory do i have left on this phone,oos,test
+can i set up mobile deposits,oos,test
+sell three calls of of nvda,oos,test
+what bills is congress talking about passing or blocking today,oos,test
+how much data does my phone have left this month,oos,test
+how do i add someone to my account,oos,test
+how much money would my house sell for,oos,test
+how do i install new cabinets,oos,test
+is there a fee for cancelling a flight i've booked,oos,test
+delete the contact uncle john from my phone,oos,test
+search my contacts for the auto repair place,oos,test
+does my carrier have coverage in europe,oos,test
+is there a cheaper rate with another carrier for my mobile,oos,test
+what are the limits in my phone plan,oos,test
+is there a way to change your houses address,oos,test
+does dhl deliver to my address,oos,test
+how frequently is the bus running today,oos,test
+is there a better bus route i should be taking,oos,test
+what stores are at my local mall,oos,test
+i need to get kalee added to my phone plan,oos,test
+what is the price of other company's similar phone plans,oos,test
+how long do i have to wait to get my refund,oos,test
+how long does it take the irs to issue a tax refund,oos,test
+do you know if it is possible to close my savings account,oos,test
+how hard is it to close a bank account at wells fargo,oos,test
+add my wife as an authorized user to checking account 20905432,oos,test
+i would like to upgrade to full coverage for my car,oos,test
+who has the cheapest insurance for my model car in the area,oos,test
+tell me the value on my current car,oos,test
+where can i list my vehicle for sell,oos,test
+what is the price to buy more data on my phone,oos,test
+i need to add a person to my bank account,oos,test
+who is the best local real estate agent,oos,test
+i want to install new tiles in my kitchen,oos,test
+what's the way for delta to cancel a flight,oos,test
+read the phone number for mom in my phone contacts,oos,test
+create a contact labeled mom,oos,test
+do other providers have better coverage than my cell carrier,oos,test
+does centurytel offer any better plans than the one i'm on,oos,test
+"what's going on in the world today, anything major",oos,test
+what is the extra digits that are sometimes included on my zip code,oos,test
+what's the extended zipcode for my address,oos,test
+is there an alternate bus stop close to my home i can use,oos,test
+what stores are in the local mall,oos,test
+"add mary to my phone plan, please",oos,test
+how much is it to get more data on my phone plan,oos,test
+can i use direct deposit for my tax refund,oos,test
+how much of a refund will i get this year,oos,test
+please take all my money out of my checking account and close the account,oos,test
+what are cars like mine selling for online,oos,test
+what's the blue book value of my car,oos,test
+what are the last 4 digits of my credit card number,oos,test
+switch over to low power mode to preserve battery life,oos,test
+show me the most popular nonfiction book currently on the market,oos,test
+can you recommend some fiction books,oos,test
+how can i repair a broken watch,oos,test
+what's out at the theaters right now,oos,test
+what is the most popular movie currently in theaters,oos,test
+what is the cheapest new car for this year,oos,test
+show me new cars with the highest safety rating,oos,test
+i am looking for a suit for work,oos,test
+i need to find a black suit under $100,oos,test
+what is a good laptop for gaming,oos,test
+"show me laptops for sale that are under $2,000",oos,test
+which element on the periodic table is k,oos,test
+what kind of bonds do molecules have,oos,test
+how much is my car worth used,oos,test
+look up prices for parking at the airport over the weekend,oos,test
+what is the best way for dealing with the airport,oos,test
+what are my hours this week at work,oos,test
+can you check my voicemail,oos,test
+how many voicemails are currently in my inbox,oos,test
+i would like to know how long a charge is suppose to last on my phone,oos,test
+check battery health on this device,oos,test
+what is a well reviewed book for a teenage girl to read,oos,test
+i want to find new cyberpunk fiction books,oos,test
+what channel is cw on,oos,test
+what is the most rented movie this week,oos,test
+what is a good movie to go see in theaters for a family with young kids,oos,test
+i would like to find a stylish suit for a party,oos,test
+can you give me suggestions for a professional suit under $200,oos,test
+when is it cheapest to travel to hawaii,oos,test
+i need a laptop with 16gb of ram,oos,test
+what is the best reviewed laptop available on the market,oos,test
+give me information about the element carbon and its reactions with hydrogen,oos,test
+what is a good chemistry experiment to learn from,oos,test
+how much is this years model of my car cost,oos,test
+how do i best deal with the airport,oos,test
+remind me of the address for my workplace please,oos,test
+what time do i have to go to work today,oos,test
+how many voicemail messages do i have,oos,test
+erase all voicemails in my inbox please,oos,test
+can you look up grocery coupons for me,oos,test
+what is money used for,oos,test
+what are some natural remedies to help ease stress,oos,test
+what are some good methods of relieving stress,oos,test
+how do you make sure a bridge doesn't fall down,oos,test
+what is the median salary for someone with an engineering degree,oos,test
+what size pipes are used for sinks,oos,test
+why would the water be turned off,oos,test
+what is a good sink filter for water,oos,test
+what does water taste like,oos,test
+are there any sales on groceries today,oos,test
+when was my lawn last mowed,oos,test
+what store has the best deals going on right now,oos,test
+can you tell me the best time to visit downtown when driving,oos,test
+am i currently connected to wifi,oos,test
+is there an internet outage in my area,oos,test
+tell me about personal finance,oos,test
+does amazon collect my personal information,oos,test
+check the status of my amazon orders for me,oos,test
+what is the official language of romania,oos,test
+show me the best times to book flights for traveling to another country,oos,test
+disconnect from wifi immediately please,oos,test
+am i connected to wifi,oos,test
+list the contents of my safety deposit box at the bank,oos,test
+what's the more secure bank vault,oos,test
+what coupons do i have for restaurants,oos,test
+how do i make money,oos,test
+can you give me some stress management tips,oos,test
+how unhealthy is stress,oos,test
+what's the best way to build a skyscraper,oos,test
+find engineering programs to apply to,oos,test
+what kind of glue is used for gluing pipes together,oos,test
+check to see how many miles are on my car,oos,test
+how do i change my windshield wipers,oos,test
+how many ppm of particulate is in my local water,oos,test
+what color is water,oos,test
+is anything on my grocery list on sale today,oos,test
+how long does it take for grass seed to grow on my lawn,oos,test
+please activate a wireless hotspot so i can use the internet,oos,test
+look up a good broker for mutual funds,oos,test
+what are the best personal finance practices,oos,test
+will amazon ship an order even if there was a pricing mistake,oos,test
+where did mandarin originate from,oos,test
+what are some of the most visited countries for people looking to travel abroad,oos,test
+tell me which wifi network you are connected to right now,oos,test
+what is my current signal strength,oos,test
+if i'm locked in a bank vault what's the best way to get out,oos,test
+how do i upgrade my operating system,oos,test
+how much ram does my computer have,oos,test
+is it ok to feed dogs people food,oos,test
+how do you fix a leaking sink,oos,test
+how do you unclog a toilet,oos,test
+can you tell me local crime in my area,oos,test
+what's the power consumption of my fridge,oos,test
+what is the warranty on my microwave,oos,test
+how do i use my microwaves defrost,oos,test
+how do you get red wine out of the carpet,oos,test
+how do i get stains out of the carpet,oos,test
+what is the highest quality carpet available,oos,test
+has everyone come home from school,oos,test
+what time did my daughter get home from her date,oos,test
+is my computer free from viruses,oos,test
+are you allowed to call someone a dirty name as part of free speech,oos,test
+can you really get arrested for yelling fire in a crowded theater,oos,test
+what amendment guarantees the freedom of speech to americans,oos,test
+do employers have to honor freedom of speech,oos,test
+what's the average score on a round of golf,oos,test
+where is the closest driving range,oos,test
+when does tiger woods play next,oos,test
+how can i improve my golf swing,oos,test
+are your step-parent's parents considered your grandparents,oos,test
+what's a good gift to get for your grandparents,oos,test
+what year did my grandparents get married,oos,test
+fun gift ideas to give to grandparents,oos,test
+which came first; greek mythology or roman mythology,oos,test
+how many greek mythology characters are there,oos,test
+who created the world in greek mythology,oos,test
+what was hercules the god of,oos,test
+how many harry potter books are there,oos,test
+what is harry's real name,oos,test
+who played ronald weasly,oos,test
+how do you repel a bear when you're out on a hike,oos,test
+where's the best place to hike in the rockies,oos,test
+what should i wear to hike,oos,test
+what is the main cause of becoming homeless,oos,test
+how many people are jobless in america,oos,test
+how many homeless people are there,oos,test
+where are most homeless people,oos,test
+are indians nowadays reminiscent of a decade ago,oos,test
+what were indians like 100 years ago,oos,test
+how old is jennifer aniston,oos,test
+i need tips on how to overcome insomnia,oos,test
+how many people have insomnia,oos,test
+what causes dyslexia,oos,test
+is insomnia curable,oos,test
+what are sigmund freud's most famous books,oos,test
+what year was jane austen born,oos,test
+where is te lawrence,oos,test
+who is jane goodall,oos,test
+how long does it take to get your yellow belt in karate,oos,test
+what's the most practiced form of mma in the world,oos,test
+what is the highest belt in karate,oos,test
+where does jiu jitsu originate,oos,test
+what's the proper subject verb order in japanese,oos,test
+how do i learn more about linguistics,oos,test
+what kind of paint do makeup artists use,oos,test
+the bus moves with tyre,oos,test
+how the bus moves,oos,test
+what are some good resources to learn about mental illness,oos,test
+are people with a mental illness eligible for disability,oos,test
+how many people suffer from mental illness,oos,test
+how can i get help for my mental health,oos,test
+what's trending now,oos,test
+what's the first romantic movie ever made,oos,test
+"when was the term ""zombie"" first used",oos,test
+what kind of traits do vampires have,oos,test
+what do mummies eat,oos,test
+send information on flood clean up to my phone,oos,test
+what's the cost of buying a sump pump,oos,test
+recommend a flood clean up service,oos,test
+what is the safest model of airplane to fly in,oos,test
+what year was the first airplane built in,oos,test
+what's the best reviewed local roof repair place,oos,test
+what's the best type of plan to upgrade to,oos,test
+give me a suggestion for roofers,oos,test
+where can i buy new shingles,oos,test
+what's the safest pet to be around toddlers,oos,test
+why is my dog vomiting after eating,oos,test
+tiger,oos,test
+what's the average rent of apartments in my city,oos,test
+are there any apartments for rent nearby,oos,test
+what are apartment prices now,oos,test
+what's the highest building in the world,oos,test
+where is the closest architecture college,oos,test
+where can i submit my architecture plans,oos,test
+who is the best architecture,oos,test
+please give me a listing of all the bottled water brands in the area,oos,test
+what are the lowest prices of bottled water at costco,oos,test
+how do they filter pollutants out of bottled water,oos,test
+what's the cost of bottled water,oos,test
+what's the cost to have a business card printed,oos,test
+when can i get a business card printed locally,oos,test
+what to use to design my business cards,oos,test
+download all the photos off my phone into the cloud,oos,test
+tell me about that kind of cameras,oos,test
+how much is the new nikon camera,oos,test
+what kind of camera should i buy,oos,test
+how much candy have i consumed this week,oos,test
+how many flavors of mnm's are there,oos,test
+who makes milky way bars,oos,test
+how safe is it to consume the substance h2o,oos,test
+how many elements are on the periodic table,oos,test
+what's the chemical composition of a fart,oos,test
+what is phosphorus on the periodic table,oos,test
+look up some christmas songs for me,oos,test
+is espn covering the golden state warriors game,oos,test
+how many calories does doing 20 situps burn,oos,test
+what is a normal resting heart rate,oos,test
+should i run every day,oos,test
+how many months do i left in my hbo subscription,oos,test
+when does game of thrones return on hbo,oos,test
+cancel my subscription to scientific american,oos,test
+i'd like to renew my subscription to playboy,oos,test
+what are popular lifestyle magazines,oos,test
+what are popular sports magazines,oos,test
+how can i use make up to cover a cut on my cheek,oos,test
+what's the best make-up to cover a black eye,oos,test
+send me videos of how to do a smoky eye,oos,test
+whats the best rated lipstick,oos,test
+when will the government file another antitrust suit against microsoft,oos,test
+when will microsoft drop support for windows 7,oos,test
+how do i make a sentence have stylized strike out in microsoft word,oos,test
+how can i control where microsoft word inserts a page break,oos,test
+what are the current prices for mushrooms,oos,test
+what bands are touring in my city this week,oos,test
+i need for you to look up some of the major gods in mythology,oos,test
+what was the original name of jesus in egyptian myth,oos,test
+was the god osiris a titan or an old god,oos,test
+tell me who aphrodite is,oos,test
+what activities can i to do outside today,oos,test
+when will the daffodils bloom this year,oos,test
+what zelda games are available on the switch,oos,test
+i want to buy some nintendo switch game,oos,test
+how much does a nintendo switch cost,oos,test
+show me a cool nintendo switch game,oos,test
+can you check how many miles i walked today when i was out get the info from my phone,oos,test
+can you check how many steps i have walked in the last week from my phone app,oos,test
+what should i do if it hurts when i pee,oos,test
+what are the symptoms of cancer,oos,test
+how many pokemon have i caught in my pokemon go app,oos,test
+tell me what pokemon is,oos,test
+has the school my kids go to been in the news for any reason,oos,test
+are there any school closures today,oos,test
+how long is the school year,oos,test
+why did a bunch of christians go off murdering muslims in the middle ages,oos,test
+what was the point of the crusades,oos,test
+what other countries speak the english language,oos,test
+why doesn't english have consistent forms,oos,test
+do they speak english in australia,oos,test
+who teaches english near me,oos,test
+can you see what the budget for the united states military was in 2018,oos,test
+can you look at what the oldest age is someone can enlist in the army,oos,test
+how many years do you need to be in the army to get a college tuition,oos,test
+where are most the servicemen right now,oos,test
+what movies are playing at my local cinemax,oos,test
+what time is a star is born showing,oos,test
+what movies are playing,oos,test
+can you get me the scores from the games that were played last night,oos,test
+has there been any times when lebron james was arrested,oos,test
+what are the new player rankings for the nhl,oos,test
+who won in the gsw vs suns game last night,oos,test
+give me the news on the newspaper today,oos,test
+tell me a list of my local papers,oos,test
+what's the newspaper today,oos,test
+would you let me know who won the gold metal in gymnastics at the olympics,oos,test
+"at the olympics, what country won the gold medal in basketball",oos,test
+where will the next olympics be hosted,oos,test
+when are the winter olympic games,oos,test
+what films are in the running for best song at this year's oscars,oos,test
+who are the nominees for best picture this year,oos,test
+give me information on the oscars,oos,test
+tell me about the oscars,oos,test
+why did we elect this woman who made amazon leave and take its jobs with it,oos,test
+how many people live in vermillion,oos,test
+what's a good way to organize my tools in my garage,oos,test
+what's the cost of a good pegboard,oos,test
+is the stop sign around the corner still knocked over,oos,test
+is there a fork in the road sign at main & 1st avenue,oos,test
+are there cameras hidden in stop lights,oos,test
+what does a flashing yellow light mean,oos,test
+what is the deadline to register at university of georgia,oos,test
+what universities are nearby to me and highly rated,oos,test
+what are the top rated universities within my state,oos,test
+will the anti-vaxxers die off if no one gives them vaccines,oos,test
+how safe is the herpes vaccine they give women,oos,test
+where can i get the flu shot,oos,test
+when do i have to get the mmr,oos,test
+how much are the clorox detergents,oos,test
+when will nightwish be touring through my city,oos,test
+does iron maiden have any new releases,oos,test
+tell me something about linkin park,oos,test
+i need you to check the resistance of a coil wrapped 6 times with an id of 25mm,oos,test
+can you tell me whether the knicks will play the lakers this week,oos,test
+what do you do if your 4 year old just ate playdoh,oos,test
+when do the kids get out of school today,oos,test
+please check up on my son's homework,oos,test
+give me a list of the top three landscaping companies nearby,oos,test
+when should you mow your grass after it's rained,oos,test
+how much sugar was in my urine this morning,oos,test
+what's a good blouse to wear with pink shoes,oos,test
+what are the best jeans in my size,oos,test
+how much does it cost to spay a puppy,oos,test
+what's the best style shoe to wear to the prom,oos,test
+can you tell me about that tornado that just tore up alabama,oos,test
+tell me what the hot topics are that are trending on google,oos,test
+what happened with the summit between trump and jong,oos,test
+check and see what the local news in broadcasting,oos,test
+please uninstall this intrusive social media app,oos,test
+upload the pictures to the correct album,oos,test
+i have a super runny nose and want to find a doctor,oos,test
+which medicine to relieve my cough,oos,test
+how do i get rid of blocked nose at home,oos,test
+how do i get rid of sore throat at home,oos,test
+how can i make my living room appear to be bigger than it is,oos,test
+i'd like to find some curtains that look good in this room,oos,test
+how to paint walls,oos,test
+how to fix walls,oos,test
+can you tell me the purpose of a safe deposit box,oos,test
+can you store a gun in a safe deposit box,oos,test
+how do you get a safe deposit box,oos,test
+look up how to apply cream to smooth itchiness,oos,test
+"how do i deal with angry, painful red bumps",oos,test
+where should i go if i hammered a nail through my foot,oos,test
+how long does it take to call an ambulance,oos,test
+how to get the right medicine,oos,test
+how to take care of the sick,oos,test
+do vegans really want to blame cows for climate change,oos,test
+give me a recommendation for a local landscaper,oos,test
+i need to hire a grass treatment specialist,oos,test
+when is the best time of year for pruning,oos,test
+find someone local who mows lawns,oos,test
+create a speech on historical events surrounding albert einstein,oos,test
+create a pamphlet on albert einsteins childhood,oos,test
+what is albert einstein famous for,oos,test
+when was albert einstein born,oos,test
+when will cameron release the sequel to avatar,oos,test
+can you please start the avatar movie for me,oos,test
+is the movie avatar culturally insensitive,oos,test
+could you create a new avatar for me,oos,test
+does bill gates still have any material participation in the running of microsoft,oos,test
+tell me more about bill gates,oos,test
+give me the weather forecast for today,oos,test
+what is bitcoin trading for currently,oos,test
+where can i have a black and white photo blown up to poster size,oos,test
+adjust the contrast of the black and white photos,oos,test
+can you colorize a black and white photo,oos,test
+add color to the black and white photos,oos,test
+how many people were killed in the boston marathon by bombers,oos,test
+compile a list of historical events from the boston marathon,oos,test
+time my next run at the boston marathon,oos,test
+when will the next boston marathon be,oos,test
+look up which animal is represented in this year's chinese new year,oos,test
+what is the animal for this chinese new year,oos,test
+would it be legal to have battles to the death in a homemade colosseum,oos,test
+do the romans still use the colosseum for anything today,oos,test
+where is the colosseum,oos,test
+"can you really time your compressions to queen's ""another one bites the dust""",oos,test
+do i have to put my mouth on theirs when doing cpr,oos,test
+what is the breath to compression ratio for cpr,oos,test
+tell me how to perform cpr,oos,test
+create a for-while loop that continues 10 times,oos,test
+where are classes taught near me for c++,oos,test
+"declare a variable named ""golf""",oos,test
+how do i write c++,oos,test
+is the depiction of gold mining in the movie the ballad of buster scruggs realistic,oos,test
+do you own the mineral rights to gold nuggets you find in your back yard,oos,test
+where is the best place to mine for gold,oos,test
+when was the gold rush,oos,test
+make a list of facts about green book,oos,test
+find out when green book was created,oos,test
+who wrote green book,oos,test
+what's the main export by the peoples of greenland,oos,test
+how many people still live on greenland,oos,test
+scan my photos and tell me which hair style is most suiting for my face,oos,test
+create several photos of me with different hair styles,oos,test
+latest hair styles for long natural hair,oos,test
+show video of hair styling tips,oos,test
+did a man really die trying to be loved by a horse,oos,test
+how many acres do you need to buy a horse,oos,test
+get me a picture of a horse,oos,test
+does eating poop really help your gut fauna,oos,test
+is there a vaccine for ebola,oos,test
+find out how many latin scholars there are at the university of chicago,oos,test
+make a list of side hustles i could start today to make a little extra cash,oos,test
+make a list of stocks that would be good to invest in to start making money,oos,test
+how can i add my signature to the proposed bill legalizing prostitution,oos,test
+what's the roi doing arbitrage with ebay,oos,test
+do women still bare their chests for beads at mardi gras,oos,test
+when's the next mardi gras going to be,oos,test
+what is the best way to kill microbes,oos,test
+start a speech on microbes for me,oos,test
+inform me of what microbes are,oos,test
+what is the top 10 best modems,oos,test
+what is the time signature for the castlevania song bloody tears,oos,test
+can you tell me what key frank zappa's keep it greasy is in,oos,test
+please go to wikipedia and search for articles related to nsa,oos,test
+can the nsa crack the encryption on my iphone,oos,test
+does the nsa listen to me,oos,test
+could you pull up the nsa website,oos,test
+can you see if the octopus eggs have hatched yet,oos,test
+what do you do if your cat eats an octopus,oos,test
+find out which museum houses the most post modern art in new york state,oos,test
+look up the top 3 selling post modern artists in the united states,oos,test
+create a portrait for me using post modern art,oos,test
+find me examples of post modern art,oos,test
+find the names of all the rain forests located in south america,oos,test
+does cutting down the rain forest really add to global warming,oos,test
+what's the current demand for wood from rain forests,oos,test
+what's the current prevailing interest rate for mortgages in my area,oos,test
+how's the real estate market doing this week,oos,test
+please list my real estate for sale,oos,test
+make an ad to sell my real estate,oos,test
+what's the status of robotic servants from japan,oos,test
+finish the final touches on my newest robotic creation,oos,test
+can a robot really travel back in time,oos,test
+program my new robot to bring me snacks,oos,test
+how long would it take you to die of thirst in the sahara desert,oos,test
+can a samurai sword deflect a bullet,oos,test
+how much for a samurai sword,oos,test
+make a list of what materials have been used for spacesuits,oos,test
+what size space suit should you get based on your girth,oos,test
+see if you can purchase a spacesuit online,oos,test
+compile a folder of paintings of sparta,oos,test
+display history of sparta,oos,test
+compile a list of articles pertaining to venture capital funding for me,oos,test
+start a portfolio on venture capital funding for me to look over,oos,test
+how do i get venture capital for my app,oos,test
+what's the latest vc funded company,oos,test
+i'd like to hire a wedding planner and need help finding one,oos,test
+how to plan for weddings,oos,test
+find out how many whales are currently in monterey bay,oos,test
+make a chart of the different types of whales,oos,test
+what did my best friend do in the kitchen while we were gone,oos,test
+what's my boss' home address,oos,test
+what's it like to have parents who actually love you,oos,test
+is there any news if my parents survived the crash,oos,test
+tell me who gives the best motivational speeches on the web,oos,test
+find an article on celebrities who made it out of poverty,oos,test
+send me a motivational quote everyday for the next week,oos,test
+who is the hardest working man in hollywood,oos,test
+tell me where i can get more information on getting a job at the post office,oos,test
+pull up the classifieds and read the career section to me,oos,test
+help me find a new position as a programmer,oos,test
+what's the best career search website,oos,test
+write the next chapter of my biography and let me know when you have finished it,oos,test
+give me a list of the biographies written by nyu professors after 2001,oos,test
+i would like for you to start a biography on me,oos,test
+show me all biographies on teddy kennedy,oos,test
+find out what supplies i am missing and will need on my upcoming camping trip,oos,test
+what are the camping restrictions at bear island,oos,test
+find articles that can help me advance my position in my work field,oos,test
+show me what one should do to get ahead in a tech corporation,oos,test
+get me a copy of a book on negotiation in the workplace,oos,test
+look up ways for me to advance my job placement,oos,test
+see if there is a recipe to make a casserole without any dairy,oos,test
+tell me in how many different colors i can get dinner plates from pier one imports,oos,test
+tell me amazon's choice for a set of 4 dinner plates,oos,test
+find out where i can by melamine dinner plates,oos,test
+find out what the maximum memory size is that i can buy in a dvd,oos,test
+tell me who makes the best dvd's for movie storage,oos,test
+how many dvds do i currently have on file,oos,test
+give me a listing of all my dvd's,oos,test
+look up the conversion rate for the euro to dollar exchange,oos,test
+how do i put a lens that's fallen out back in my glasses,oos,test
+i need you to order a new pair of eyeglasses for me,oos,test
+tell me what my current eyeglasses prescription is,oos,test
+show me examples of cute eyeglass frames,oos,test
+make a list of all sites in the us where spirits have been seen at night,oos,test
+tell me how to get rid of a spirit that's haunting me,oos,test
+show me how to contact a paranormal spirit,oos,test
+tell me a scary story,oos,test
+show me the goals of my local police department in terms of reducing crime,oos,test
+make a list of goals i need to meet in order to write a book,oos,test
+what is the distance between the goal posts in football,oos,test
+remind me what my weight loss goals are,oos,test
+give me a list of tax attorneys that practice in my city,oos,test
+tell me how i can file a pleading in circuit court,oos,test
+give me the number of a traffic attorney near here,oos,test
+what are the top rated local lawyers,oos,test
+find out how many miles the mississippi waterway runs,oos,test
+tell me what the longest tributary is in venezuela,oos,test
+please book another boat for this weekends trip,oos,test
+get me a list of universities that provide full scholarships in arizona,oos,test
+tell me where to go to get my son enrolled in public kindergarten,oos,test
+"do a job search on monstercom for jobs in the tech field in arlington, va",oos,test
+"i need to find work, help me connect to a local business through linkedin",oos,test
+detail a list of possible job openings in the miami public school system,oos,test
+look for a position similar to mine that is open around my area,oos,test
+find out where one can get involved in discussing local election issues,oos,test
+give me a list of the top 5 issues people have in this country,oos,test
+what is the government department that regulates emissions,oos,test
+what's the highest rated social services non-profit,oos,test
+explain to me the process of evaporation,oos,test
+how do i write an iep for a high schooler,oos,test
+tell me how to refinish a wooden desk,oos,test
+tell me how to make a lesson plan,oos,test
+tell me where i can get the cheapest tennis balls on the internet,oos,test
+play the current tennis match on the tv in the living room,oos,test
+give me a list of the top 10 tennis players in the world,oos,test
+make a chart of all the tennis scores from this year,oos,test
+find the best prices for toothpaste at any store within a 5 mile radius of my location,oos,test
+tell me what the best shampoo is for someone with dry scalp,oos,test
+what's the best price on a gray xl ll bean men's parka,oos,test
+tell me who has the cheapest watch bands on ebay,oos,test
+how do i set the time on my tag heuer,oos,test
+tell me the steps as to how to begin a career as a journalist,oos,test
+give me prices on a copy of the mla grammar handbook,oos,test
+put words on the paper about what you want,oos,test
+put into words what you want,oos,test
+what kind of foods are border collies allergic to,oos,test
+find out how i can best clip my dog's nails,oos,test
+what is the lifespan of a border collie,oos,test
+look up daily dog kennels in my area,oos,test
+give me a list of grocery stores that sell japanese sweet potatoes,oos,test
+tell me the price of bananas at whole foods this week,oos,test
+call the grocery store and get their operational hours,oos,test
+call an uber to take me to the closest grocery store,oos,test
+show me how many community centers are located within 5 miles of my location,oos,test
+which houses do not have automatic spot lights in front of their garage,oos,test
+are all the street lamps working on my street,oos,test
+make a list of all community gardens near me,oos,test
+tell me where to send my resume in order to get a job at delta airlines,oos,test
+review my resume for spelling errors,oos,test
+please print out copies of my resume,oos,test
+please spell check my resume,oos,test
+where can i get 100% merino wool t-shirts on the internet,oos,test
+show me all listings on amazon for leather belts for men,oos,test
+tell me how many blue ties i own,oos,test
+who is the start of the movie almost famous,oos,test
+search up someone who plays in a movie,oos,test
+search up the cast in the walking dead,oos,test
+tell me about the amusement park,oos,test
+what's the amusement park like,oos,test
+take a ride on the ferris wheel,oos,test
+go on the ferris wheel,oos,test
+what is the cost of four double a batteries,oos,test
+instruct a list of all the brands of cereal manufactured by kelloggs,oos,test
+compare prices of malt-o-meal to kelloggs,oos,test
+what kinds of cereal are gluten free,oos,test
+what kinds of cereal are low sugar,oos,test
+what is the last time the living room was vacuumed,oos,test
+search all movies created by disney in the 1980's,oos,test
+does disney world close when it storms,oos,test
+mickey mouse is a huge part of disney,oos,test
+what are the hours for disney world,oos,test
+what time did i get the last text message i received,oos,test
+please read me the last text message i received,oos,test
+read my friend's text message,oos,test
+watch the stories on instagram,oos,test
+update my status on instagram,oos,test
+can you check on what it would cost me to upgrade my iphone with t-mobile,oos,test
+please alert me when my iphone battery falls below 30%,oos,test
+can you look at when the next iphone is due out,oos,test
+what type of industries do innovation managers work in,oos,test
+what are the requirements of a lab technician,oos,test
+generate a list of 20 songs that include the word love in the title,oos,test
+create a 500 word letter expressing love,oos,test
+find a couple's therapist who can help me and my wife,oos,test
+what does the average cost of an engagement ring,oos,test
+what is popular in fashion right now,oos,test
+does denim go with anything,oos,test
+accept incoming phone call,oos,test
+deny incoming phone call,oos,test
+what do i wear on my feet when it rains,oos,test
+what do i put on my feet,oos,test
+what are the words to the chorus for this song,oos,test
+display the song lyrics for me,oos,test
+"google ""odell beckham free agency""",oos,test
+clear my search history,oos,test
+compare the new life growth in trees when the seasons change,oos,test
+plant all your flowers just after easter in early april,oos,test
+find a good toy to give a 5 year old boy that costs less than $40,oos,test
+find out where i can buy a barbie doll for my niece,oos,test
+look on amazon for the price of a nitendo switch,oos,test
+what brand was the last advertisement for,oos,test
+how do i skip all of the advertisements,oos,test
+make a list of decor i would need to have a titanic themed birthday party,oos,test
+aquire the soundtracks from the movie if i stay and add them to my ipod,oos,test
+"i watched ""were the millers"" on netflix last night",oos,test
+"can you find ""were the millers"" on hulu",oos,test
+"how many people have held the role of county attorney bearing the family name ""dixon""",oos,test
+tell me about the candidates running for local office in my area,oos,test
+find out who is the representative of my district,oos,test
+generate a list of the past 10 judge executives,oos,test
+look up the email address of the local police,oos,test
+how many hits have i done today,oos,test
+change out the older photos with the newer ones,oos,test
+organize photos by year they were taken,oos,test
+can you group my photos by location,oos,test
+organize my photos by date please,oos,test
+tell me what my local park's policy is on letting dogs off of leashes,oos,test
+look up the operating hours of my local park on weekends,oos,test
+how many parks are within 20 miles of me,oos,test
+check to see if i still have allergy medication,oos,test
+sign me up for the writing class you told me about 2 days ago,oos,test
+find articles on essay writing for beginners,oos,test
+how long should an essay be,oos,test
+how do you start an essay,oos,test
+what should you do if your laundry machine is making a high pitched whine,oos,test
+find out who the best appliance repairman is for the downtown area,oos,test
+look up local repair shops that work on vacuum cleaners,oos,test
+can i get a sear's appliance repairman,oos,test
+find directions to the sunshine car wash from my house,oos,test
+can you book me an appointment at a car wash,oos,test
+what brush can i use to wash my car that won't scratch it,oos,test
+please clean the car windows,oos,test
+vacuum out the car,oos,test
+schedule an appointment with the credit counselor for tuesday,oos,test
+find a credit mentoring service number for me please,oos,test
+how much does it cost to get two jackets dry cleaned,oos,test
+look up articles on the green dry cleaning industry,oos,test
+find a cleaner that specializes in suede,oos,test
+when should you use a dry cleaner,oos,test
+create emergency phone numbers list,oos,test
+do sets of 25 set-ups each morning til you have completed your goal,oos,test
+keep a note of how many miles you walk a day,oos,test
+how much weight should i lift to get buff,oos,test
+what's a good stretch to do to limber up,oos,test
+look up the most requested famous person for quotes,oos,test
+what is the most famous quote on the internet,oos,test
+make a list of the top 100 famous quotes,oos,test
+show me the top 10 quotes by mark twain,oos,test
+what do you do if you can't stop vomiting,oos,test
+what should i take for a cold,oos,test
+"i have too many credit cards, is there any way you can help me organize them",oos,test
+find a credit counseling service for me on the web,oos,test
+explain how to reduce my debt burden,oos,test
+look up the current auto loan rate at chase bank,oos,test
+look up student loan offers on google,oos,test
+check current prime mortgage rate,oos,test
+what should you do if you can't be bothered to get out of bed,oos,test
+send me a quote from a motivational speaker twice a day,oos,test
+find me a book on motivational speaking from amazon,oos,test
+check to see if i need a pass to use the parking garages downtown,oos,test
+can you check to see which parking garages are open downtown,oos,test
+how much does it cost to use the parking garage downtown,oos,test
+what's a good way of backing out of a parking spot,oos,test
+search the web for monthly parking near my house,oos,test
+find out where parking is close to the stadium,oos,test
+how do i get perfect alignment with the curb,oos,test
+describe to me how i can learn to make small talk,oos,test
+explain how small talk helps bind groups together,oos,test
+what do you do all day while i'm at work,oos,test
+"so, hang out around this house often",oos,test
+tell me the best way to freshen the smell in my car,oos,test
+where's the closest car wash my car smells,oos,test
+how much is auto febreeze on amazon,oos,test
+find out how to deodorize a car,oos,test
+see if you can find a good vegetable wash for me,oos,test
+look up website on container gardening,oos,test
+are we allowed to wash our cars during the drought,oos,test
+request a refund on the car wax i bought yesterday,oos,test
+i'd like to hire someone to wash my car,oos,test
+find out what gentlemen are wearing to weddings these days,oos,test
+find me articles on appropriate wedding attire,oos,test
+zip the back of the brides maid dress,oos,test
+rent the tuxedo the day before,oos,test
+find available letter writing classes at the local community college,oos,test
+find me a graphic tutorial on writing longhand,oos,test
+order me a book of stamps and envelopes,oos,test
+start listening to me dictate a letter,oos,test
+"email my boss, tell him i wont be in today",oos,test
+are the schools closed,oos,test
+let me know what time the patriots game starts,oos,test
+tell me how long until the nascar race begins,oos,test
+are there any sales on liquor,oos,test
+what shows are on tonight,oos,test
+are there any new job postings in my area in the last hour for jobs on craigslist,oos,test
+see if there are any employment agencies hiring managers right now,oos,test
+can you tell me what the best places are to look for a job online,oos,test
+sign me up for the slack employment forum,oos,test
+please replay the last five minutes,oos,test
+can you enable subtitles,oos,test
+consult the gq website to find what men wear to weddings,oos,test
+order me a blue pin stripe suit from saville row,oos,test
+what's in fashion this month,oos,test
+is it too late to wear white,oos,test
+how many calories does jumping up and down burn,oos,test
+how many push-ups do i need to do to get ripped,oos,test
+fill up my water bottle for the gym,oos,test
+pick out an excerise outfit for me,oos,test
+find out how long a cold should last before i call a doctor,oos,test
+what should i take for nausea,oos,test
+how do you relieve a hangover,oos,test
+what is a good home remedy for a rash,oos,test
+"i have a rash, what can i use for it",oos,test
+can you order some ointment for me,oos,test
+how do i get rid of an itchy rash,oos,test
+forward the text i just got from henry to giselle,oos,test
+please read the text message i just received,oos,test
+save my text on my laptop hard drive,oos,test
+what time does my ex-boss leave the office,oos,test
+how much does gun ammunition cost,oos,test
+restart my newspaper delivery for monday,oos,test
+are there any messages,oos,test
+what's that smell,oos,test
+get me a list of the best savings account rates right now,oos,test
+is beer legal in this state,oos,test
+get me articles and pics of different types of household bugs for this area,oos,test
+what should i do if i saw a cockroach in my house,oos,test
+look up articles on squealing brakes for ford f-150's,oos,test
+please answer the phone and put it on speaker on the tv,oos,test
+can you tell me who's calling me,oos,test
+answer the phone,oos,test
+ignore call,oos,test
+find out what type of wax is needed for a late model ford sedan,oos,test
+what's the first thing you should do to wash your car,oos,test
+what supplies do i need to clean my car,oos,test
+look up articles on car washing at home,oos,test
+how old is the oldest person that is in the guiness book of world records,oos,test
+how could i get into the guiness book of world records,oos,test
+what person is the heaviest ever recorded,oos,test
+who has the longest hair ever,oos,test
+can you look at what average reviews say about the new windows phone on amazon for me,oos,test
+tell me a summary of reviews that oakley frogskins get on amazon,oos,test
+make me a list of the top ten reviewed hiking boots on jetcom,oos,test
+show me a tabulation of reviews for lcd tv's on amazon,oos,test
+can you tell me what happened to han solo in episode 4,oos,test
+how many movies are in the star wars series,oos,test
+how many star wars movies are there,oos,test
+who plays han solo,oos,test
+which movie is it that someone says perfectly balanced as all things should be,oos,test
+what movie is the line today is our independence day from,oos,test
+what movie is it that says today is a good day to die,oos,test
+what movie does it's just a flesh wound come from,oos,test
+is michonne wrong for not working with the kingdom to put on the fair,oos,test
+which actors have played more than 1 comic book character,oos,test
+what marvel movie did mark ruffalo first appear in,oos,test
+why did negan return to his jail cell,oos,test
+is there more than one occult that a person can join,oos,test
+can i summon a demon using just an ouija board,oos,test
+what's the best way to drown a witch,oos,test
+what does it mean to join the occult,oos,test
+did madison really bathe in the potomac naked,oos,test
+can you explain a good risk strategy to me,oos,test
+what are the rules for chess,oos,test
+fill out the paperwork for tonys new daycare center,oos,test
+i need to find a new babysitter,oos,test
+get me a list of divorce attorneys in the new york area,oos,test
+how long does it take to get a divorce finalized,oos,test
+where can i find the best divorce lawyer,oos,test
+make me a map of all earthquake hotspots in the continental us,oos,test
+how much damage did the last earthquake here do,oos,test
+what was the latest tremor on the richter scale,oos,test
+get me articles on earthquake preparedness,oos,test
+what is appropriate to spend on a bouquet of flowers for mother's day,oos,test
+get me a list of personal conservation tips that i can use around the house,oos,test
+look up the average temperature changes over the last 30 years for my area,oos,test
+is the polar vortex of 2019 apart of global warming,oos,test
+what is global warming,oos,test
+can you book me a tee time at cantigny at 2 pm on saturday,oos,test
+what's the best golf club to use on the lower nine,oos,test
+how do i stop my child from setting small animals on fire for amusement,oos,test
+review chapter 6 with my son and verify his math homework answers,oos,test
+can you look up how i shoot a time lapse video on my iphone camera or is it even possible,oos,test
+how do i turn up the resolution that i am taking pictures in on my camera phone,oos,test
+print out the photos i took today,oos,test
+can you find me sheet music for the beatles white album online,oos,test
+find me a good band instructor or two to compare in my area,oos,test
+can i get a starter course for the trumpet,oos,test
+how many keys does a xylophone have,oos,test
+how many polar bears are still alive in the arctic,oos,test
+are polar bears on the endangered species list,oos,test
+what is the life expectancy of a polar bear,oos,test
+can a polar bear live in alabama,oos,test
+when will george rr martin publish the next game of thrones book,oos,test
+show me the new york times most popular book list for this week,oos,test
+how many books are in piers anthony virtual mode series,oos,test
+"order the new book titled ""ghost work""",oos,test
+please check if god is really living in a small apartment in brussels,oos,test
+what did the mesopotamians call the creator of the universe,oos,test
+put on an educational program about buddhism,oos,test
+what happens if you're skydiving and your parachute doesn't open,oos,test
+research how many deaths has resulted from skydiving,oos,test
+how many people die each year while skydiving,oos,test
+google the price of skydiving in florida,oos,test
+in what movie did mrs congeniality feature a contestant championing for world peace,oos,test
+"has there ever been total world peace, where no nations in the world are at war",oos,test
+name the leader from tibet that stands firm for world peace,oos,test
+what will it take to achieve world peace,oos,test
+was einstein right to be scared of spooky action at a distance,oos,test
+what is the nature of the big bang theory,oos,test
+how does the etheric body operate,oos,test
+do we actually have a soul,oos,test
+where can i find cheap rental skis nearby,oos,test
+check the nanny cam and send the feed to my phone,oos,test
+how much should i tip on this bill,oos,test
+send me live feed of the pre-game prediction show on my phone,oos,test
+what are the scores of other teams in this division,oos,test
+look up pitcher stats on jake rooney,oos,test
+what teams are playing right now,oos,test
+is it too late to upgrade to first class,oos,test
+"according to my fitness tracker, how many push ups have i done today",oos,test
+renew gym membership,oos,test
+what's my budget for today's shopping trip,oos,test
+can you find my car in the parking lot,oos,test
+what's the best hand to have in texas hold em,oos,test
+is gambling legal in my state,oos,test
+fold my hand,oos,test
+what time did i put in my first load of laundry,oos,test
+how much time is left on my laundry,oos,test
+report outage to my electric provider,oos,test
+power up my generator,oos,test
+call up instructables website and find article on bike assembly,oos,test
+find schematics for ikea desk assembly,oos,test
+search information on how to apply foundation,oos,test
+find instructions on how to play taboo,oos,test
+what casino game has the best odds,oos,test
+tell me how much energy i have consumed so far this year,oos,test
+give me an energy usage breakdown for march,oos,test
+how many kilowatts have i used this month,oos,test
+what's my current electric bill,oos,test
+can you locate the television remote,oos,test
+where did i last place my remote,oos,test
+do you know where the remote is,oos,test
+have you seen the remote,oos,test
+please ping the rfid in my wallet and tell me where it's at right now,oos,test
+can you detect where i placed my wallet,oos,test
+give me my wallet location,oos,test
+find my wallet,oos,test
+can you give me the gps location of harvey,oos,test
+where's my buddy steve right this second,oos,test
+locate jenny at her present position,oos,test
+let me know where jim is right now,oos,test

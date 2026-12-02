@@ -1,0 +1,16 @@
+{
+ "run": "bert_full",
+ "train_messages": 8992,
+ "epochs": 5,
+ "batch_size": 32,
+ "learning_rate": 5e-05,
+ "steps": 1405,
+ "train_minutes": 3.82,
+ "peak_gpu_memory_gb": 2.41,
+ "best_epoch": 5,
+ "best_val_macro_f1": 0.9102,
+ "parameters_millions": 109.5,
+ "max_length": 64,
+ "device": "Tesla T4",
+ "checkpoint": "bert-base-uncased"
+}

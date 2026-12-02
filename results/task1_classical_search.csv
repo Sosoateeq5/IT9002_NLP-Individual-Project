@@ -1,0 +1,94 @@
+stage,model,reduce,ngram,sublinear_tf,min_df,params,features,val_accuracy,val_macro_f1,fit_seconds
+1,Naive Bayes,none,"(1, 1)",False,1,"{""alpha"": 0.1}",2215,0.845,0.8326,0.05
+1,Logistic Regression,none,"(1, 1)",False,1,"{""C"": 10}",2215,0.883,0.8804,9.43
+1,Linear SVM,none,"(1, 1)",False,1,"{""C"": 1}",2215,0.878,0.8771,1.02
+1,Naive Bayes,none,"(1, 1)",False,2,"{""alpha"": 0.1}",1392,0.845,0.8274,0.04
+1,Logistic Regression,none,"(1, 1)",False,2,"{""C"": 10}",1392,0.884,0.8805,4.9
+1,Linear SVM,none,"(1, 1)",False,2,"{""C"": 1}",1392,0.872,0.8702,1.16
+1,Naive Bayes,none,"(1, 1)",True,1,"{""alpha"": 0.1}",2215,0.846,0.8358,0.08
+1,Logistic Regression,none,"(1, 1)",True,1,"{""C"": 10}",2215,0.884,0.8814,8.1
+1,Linear SVM,none,"(1, 1)",True,1,"{""C"": 1}",2215,0.876,0.8757,1.03
+1,Naive Bayes,none,"(1, 1)",True,2,"{""alpha"": 0.1}",1392,0.848,0.8308,0.04
+1,Logistic Regression,none,"(1, 1)",True,2,"{""C"": 10}",1392,0.884,0.8803,6.7
+1,Linear SVM,none,"(1, 1)",True,2,"{""C"": 1}",1392,0.871,0.869,1.19
+1,Naive Bayes,none,"(1, 2)",False,1,"{""alpha"": 0.1}",20594,0.841,0.8275,0.15
+1,Logistic Regression,none,"(1, 2)",False,1,"{""C"": 10}",20594,0.887,0.8872,25.76
+1,Linear SVM,none,"(1, 2)",False,1,"{""C"": 1}",20594,0.89,0.8891,0.88
+1,Naive Bayes,none,"(1, 2)",False,2,"{""alpha"": 0.1}",9246,0.84,0.8251,0.06
+1,Logistic Regression,none,"(1, 2)",False,2,"{""C"": 10}",9246,0.884,0.8833,14.84
+1,Linear SVM,none,"(1, 2)",False,2,"{""C"": 1}",9246,0.885,0.8835,0.71
+1,Naive Bayes,none,"(1, 2)",True,1,"{""alpha"": 0.1}",20594,0.841,0.8275,0.11
+1,Logistic Regression,none,"(1, 2)",True,1,"{""C"": 10}",20594,0.888,0.8877,26.95
+1,Linear SVM,none,"(1, 2)",True,1,"{""C"": 1}",20594,0.89,0.8893,0.78
+1,Naive Bayes,none,"(1, 2)",True,2,"{""alpha"": 0.1}",9246,0.84,0.8251,0.06
+1,Logistic Regression,none,"(1, 2)",True,2,"{""C"": 10}",9246,0.888,0.8873,17.82
+1,Linear SVM,none,"(1, 2)",True,2,"{""C"": 1}",9246,0.884,0.8821,1.01
+1,Naive Bayes,stem,"(1, 1)",False,1,"{""alpha"": 0.1}",1570,0.837,0.8277,0.07
+1,Logistic Regression,stem,"(1, 1)",False,1,"{""C"": 10}",1570,0.882,0.8765,7.42
+1,Linear SVM,stem,"(1, 1)",False,1,"{""C"": 1}",1570,0.875,0.875,0.99
+1,Naive Bayes,stem,"(1, 1)",False,2,"{""alpha"": 0.1}",1045,0.838,0.8285,0.04
+1,Logistic Regression,stem,"(1, 1)",False,2,"{""C"": 10}",1045,0.884,0.8781,4.24
+1,Linear SVM,stem,"(1, 1)",False,2,"{""C"": 1}",1045,0.876,0.8763,1.04
+1,Naive Bayes,stem,"(1, 1)",True,1,"{""alpha"": 0.1}",1570,0.836,0.8267,0.04
+1,Logistic Regression,stem,"(1, 1)",True,1,"{""C"": 10}",1570,0.884,0.8784,7.97
+1,Linear SVM,stem,"(1, 1)",True,1,"{""C"": 1}",1570,0.876,0.876,1.07
+1,Naive Bayes,stem,"(1, 1)",True,2,"{""alpha"": 0.1}",1045,0.84,0.8302,0.06
+1,Logistic Regression,stem,"(1, 1)",True,2,"{""C"": 10}",1045,0.879,0.8719,4.98
+1,Linear SVM,stem,"(1, 1)",True,2,"{""C"": 1}",1045,0.875,0.8745,1.04
+1,Naive Bayes,stem,"(1, 2)",False,1,"{""alpha"": 0.1}",17994,0.851,0.8366,0.07
+1,Logistic Regression,stem,"(1, 2)",False,1,"{""C"": 10}",17994,0.894,0.892,27.04
+1,Linear SVM,stem,"(1, 2)",False,1,"{""C"": 1}",17994,0.887,0.8838,0.76
+1,Naive Bayes,stem,"(1, 2)",False,2,"{""alpha"": 0.1}",8535,0.853,0.8397,0.06
+1,Logistic Regression,stem,"(1, 2)",False,2,"{""C"": 10}",8535,0.889,0.8853,14.95
+1,Linear SVM,stem,"(1, 2)",False,2,"{""C"": 1}",8535,0.888,0.8835,1.76
+1,Naive Bayes,stem,"(1, 2)",True,1,"{""alpha"": 0.1}",17994,0.85,0.8358,0.1
+1,Logistic Regression,stem,"(1, 2)",True,1,"{""C"": 10}",17994,0.893,0.8902,23.88
+1,Linear SVM,stem,"(1, 2)",True,1,"{""C"": 1}",17994,0.887,0.8839,0.77
+1,Naive Bayes,stem,"(1, 2)",True,2,"{""alpha"": 0.1}",8535,0.853,0.8396,0.06
+1,Logistic Regression,stem,"(1, 2)",True,2,"{""C"": 10}",8535,0.891,0.8875,14.7
+1,Linear SVM,stem,"(1, 2)",True,2,"{""C"": 1}",8535,0.889,0.8844,1.75
+1,Naive Bayes,lemma,"(1, 1)",False,1,"{""alpha"": 0.1}",1671,0.842,0.8301,0.04
+1,Logistic Regression,lemma,"(1, 1)",False,1,"{""C"": 10}",1671,0.882,0.876,5.39
+1,Linear SVM,lemma,"(1, 1)",False,1,"{""C"": 1}",1671,0.879,0.8776,1.04
+1,Naive Bayes,lemma,"(1, 1)",False,2,"{""alpha"": 0.1}",1068,0.838,0.8283,0.04
+1,Logistic Regression,lemma,"(1, 1)",False,2,"{""C"": 10}",1068,0.881,0.8749,7.91
+1,Linear SVM,lemma,"(1, 1)",False,2,"{""C"": 1}",1068,0.874,0.8711,1.04
+1,Naive Bayes,lemma,"(1, 1)",True,1,"{""alpha"": 0.1}",1671,0.838,0.8266,0.04
+1,Logistic Regression,lemma,"(1, 1)",True,1,"{""C"": 10}",1671,0.883,0.877,5.61
+1,Linear SVM,lemma,"(1, 1)",True,1,"{""C"": 1}",1671,0.879,0.88,1.03
+1,Naive Bayes,lemma,"(1, 1)",True,2,"{""alpha"": 0.1}",1068,0.836,0.8256,0.06
+1,Logistic Regression,lemma,"(1, 1)",True,2,"{""C"": 10}",1068,0.882,0.8764,7.43
+1,Linear SVM,lemma,"(1, 1)",True,2,"{""C"": 1}",1068,0.874,0.8711,1.0
+1,Naive Bayes,lemma,"(1, 2)",False,1,"{""alpha"": 0.1}",17079,0.848,0.8341,0.06
+1,Logistic Regression,lemma,"(1, 2)",False,1,"{""C"": 10}",17079,0.894,0.8915,22.89
+1,Linear SVM,lemma,"(1, 2)",False,1,"{""C"": 1}",17079,0.889,0.8846,0.79
+1,Naive Bayes,lemma,"(1, 2)",False,2,"{""alpha"": 0.1}",8077,0.854,0.8398,0.06
+1,Logistic Regression,lemma,"(1, 2)",False,2,"{""C"": 10}",8077,0.894,0.8914,15.53
+1,Linear SVM,lemma,"(1, 2)",False,2,"{""C"": 1}",8077,0.892,0.8875,2.06
+1,Naive Bayes,lemma,"(1, 2)",True,1,"{""alpha"": 0.1}",17079,0.847,0.8327,0.11
+1,Logistic Regression,lemma,"(1, 2)",True,1,"{""C"": 10}",17079,0.894,0.8909,21.69
+1,Linear SVM,lemma,"(1, 2)",True,1,"{""C"": 1}",17079,0.891,0.8863,0.75
+1,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 0.1}",8077,0.854,0.8398,0.05
+1,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 10}",8077,0.895,0.8925,13.69
+1,Linear SVM,lemma,"(1, 2)",True,2,"{""C"": 1}",8077,0.893,0.8882,1.77
+2,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 0.01}",8077,0.845,0.8366,0.05
+2,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 0.03}",8077,0.848,0.839,0.06
+2,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 0.1}",8077,0.854,0.8398,0.05
+2,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 0.3}",8077,0.83,0.8049,0.05
+2,Naive Bayes,lemma,"(1, 2)",True,2,"{""alpha"": 1.0}",8077,0.803,0.7687,0.05
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 1, ""class_weight"": null}",8077,0.862,0.8536,9.74
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 1, ""class_weight"": ""balanced""}",8077,0.859,0.8567,5.46
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 10, ""class_weight"": null}",8077,0.895,0.8925,14.21
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 10, ""class_weight"": ""balanced""}",8077,0.888,0.8837,10.43
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 30, ""class_weight"": null}",8077,0.89,0.8877,15.0
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 30, ""class_weight"": ""balanced""}",8077,0.887,0.8837,10.75
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 100, ""class_weight"": null}",8077,0.89,0.8893,15.59
+2,Logistic Regression,lemma,"(1, 2)",True,2,"{""C"": 100, ""class_weight"": ""balanced""}",8077,0.888,0.8874,13.27
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 0.1, ""class_weight"": null}",20594,0.852,0.845,0.67
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 0.1, ""class_weight"": ""balanced""}",20594,0.851,0.8495,0.67
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 0.3, ""class_weight"": null}",20594,0.873,0.8668,0.68
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 0.3, ""class_weight"": ""balanced""}",20594,0.877,0.8767,0.78
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 1, ""class_weight"": null}",20594,0.89,0.8893,1.05
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 1, ""class_weight"": ""balanced""}",20594,0.889,0.8868,1.07
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 3, ""class_weight"": null}",20594,0.886,0.8847,1.39
+2,Linear SVM,none,"(1, 2)",True,1,"{""C"": 3, ""class_weight"": ""balanced""}",20594,0.888,0.8864,1.13
